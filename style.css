@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1f2328;
+  background: #f6f8fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 4rem 1.25rem;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: #656d76;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 2.5rem);
+  letter-spacing: -0.035em;
+}
+
+header > p:last-child {
+  margin: 0.75rem 0 0;
+  color: #656d76;
+  line-height: 1.6;
+}
+
+#starred {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  list-style: none;
+  background: #fff;
+  border: 1px solid #d1d9e0;
+  border-radius: 0.5rem;
+}
+
+#starred li {
+  padding: 1rem 1.25rem;
+}
+
+#starred li + li {
+  border-top: 1px solid #d8dee4;
+}
+
+#starred a {
+  color: #0969da;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#starred a:hover {
+  text-decoration: underline;
+}
+
+#starred a:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid #0969da;
+  outline-offset: 3px;
+}
+
+#starred .status {
+  color: #656d76;
+}
+
+@media (max-width: 30rem) {
+  body {
+    padding-top: 2.5rem;
+  }
+}
